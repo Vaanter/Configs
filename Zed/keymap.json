@@ -1,0 +1,95 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // /"shift shift": "file_finder::Toggle"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      // "j k": ["workspace::SendKeystrokes", "escape"]
+    }
+  },
+  {
+    "bindings": {
+      "shift-f9": "debugger::Start"
+    }
+  },
+  {
+    "bindings": {
+      "f4": null
+    }
+  },
+  {
+    "context": "(OutlinePanel && not_editing)",
+    "bindings": {
+      "f4": "editor::OpenExcerpts"
+    }
+  },
+  {
+    "context": "!ContextEditor > (Editor && mode == full)",
+    "bindings": {
+      "f4": "editor::OpenExcerpts"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-w": "editor::SelectLargerSyntaxNode"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-w": null
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-up": null
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-down": null
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-alt-pagedown": "editor::MoveToNextSubwordEnd"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-alt-pageup": "editor::MoveToPreviousSubwordStart"
+    }
+  },
+  {
+    "bindings": {
+      "alt-shift-#": "editor::ToggleGitBlame"
+    }
+  },
+  {
+    "bindings": {
+      "ctrl-q": null
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-q": "editor::Hover"
+    }
+  }
+]
