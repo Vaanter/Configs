@@ -91,5 +91,22 @@
     "bindings": {
       "ctrl-q": "editor::Hover"
     }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-r": null
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-r ctrl-r": [
+        "projects::OpenRecent",
+        {
+          "create_new_window": false
+        }
+      ]
+    }
   }
 ]
